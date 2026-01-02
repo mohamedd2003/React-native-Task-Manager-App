@@ -1,50 +1,74 @@
-# Welcome to your Expo app 👋
+# Task Manager - Professional Technical Documentation
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This project is a sophisticated, efficient, and cross-platform Task Management application engineered with React Native and Expo. It follows industry-standard architectural patterns to ensure high performance and maintainability.
 
-## Get started
+## 1. Getting Started: Setup and Execution
 
-1. Install dependencies
+To set up the development environment and run the application locally, follow these steps:
 
+### Prerequisites
+- Node.js (LTS version recommended)
+- npm or yarn
+- Expo Go app on your mobile device (or an Android/iOS emulator)
+
+### Installation
+1. Clone the repository to your local machine.
+2. Navigate to the project root directory:
+   ```bash
+   cd task-manager
+   ```
+3. Install the required dependencies:
    ```bash
    npm install
    ```
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+### Execution
+Start the development server:
 ```bash
-npm run reset-project
+npx expo start
 ```
+- Scan the QR code with your **Expo Go** app to run on a physical device.
+- Press `a` for Android Emulator or `i` for iOS Simulator.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 2. Application Overview and Features
 
-To learn more about developing your project with Expo, look at the following resources:
+The Task Manager provides a seamless experience for organizing daily activities with local data persistence.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Core Features
+- **Task Creation**: Add new tasks with real-time validation.
+- **Task Management (CRUD)**: Create, Read, Update, and Delete tasks.
+- **State Categorization**: Tasks are automatically sorted into "Pending" and "Completed" blocks.
+- **Persistent Storage**: Data remains saved on the device even after closing the app or restarting the phone.
+- **Interactive Modals**: Integrated confirmation workflows for critical actions like deletion and editing.
 
-## Join the community
+### Special Instructions for Usage
+- **Validation Rule**: To maintain high-quality data, a task description must be at least **10 characters** long. The app will prevent submission and notify you if the requirement isn't met.
+- **Interaction**: Tap the circle next to a task to toggle its completion status. Use the pencil icon to edit and the trash icon to delete.
+- **Backdrop Closing**: Modals can be closed by tapping the blurred backdrop area for a more natural mobile UX.
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 3. Third-Party Libraries and Integration
+
+We utilize a robust ecosystem of libraries to enhance performance and functionality:
+
+- **@react-native-async-storage/async-storage**: Used as the persistence layer to store task data locally.
+- **nativewind**: The primary styling engine. It provides Tailwind CSS capabilities to React Native, ensuring a consistent and responsive design.
+- **react-native-uuid**: Provides unique identifiers for each task, ensuring data integrity during list operations and state updates.
+- **react-native-toast-message**: Manages the global notification system to provide non-intrusive feedback (success/error) after user actions.
+- **@expo/vector-icons**: Integrated for professional-grade iconography (Ionicons and FontAwesome), improving the visual hierarchy.
+- **expo-router**: Implements file-based routing and deep-linking capabilities for a native-like navigation experience.
+
+---
+
+## 4. Architectural Summary
+
+- **Tech Stack**: React 19, React Native 0.81, Expo SDK 54.
+- **State Management**: Optimized Custom Hooks (`useTask`) with `React.memo` integration to prevent unnecessary re-renders during text input.
+- **Project Structure**:
+  - `app/src/components`: UI components focused on visual representation.
+  - `app/src/hooks`: Centralized business logic and storage interaction.
+  - `app/src/screens`: Composition layer for page-level orchestration.
+  - `app/src/types`: Strict TypeScript interface definitions.
