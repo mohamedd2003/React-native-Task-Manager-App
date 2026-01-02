@@ -4,7 +4,7 @@
     "slug": "task-manager",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./app/assets/images/icons8-task-96.png",
+    "icon": "./app/assets/images/splash.png",
     "scheme": "taskmanager",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
